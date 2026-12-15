@@ -6,7 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Changed
-- Use `JSONResponse` instead of `ORJSONResponse` for application responses.
+- Use FastAPI's default JSON response for prediction responses.
+- Use `JSONResponse` for exception responses.
 
 ### Removed
 - Remove the direct `orjson` runtime dependency.
