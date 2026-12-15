@@ -26,7 +26,6 @@ def build_app(pyfunc_model: PyFuncModel) -> FastAPI:
         "/predictions",
         predictor,
         response_model=response_model,
-        response_class=JSONResponse,
         methods=["POST"],
     )
 
