@@ -127,14 +127,14 @@ The CI workflow checks the code and builds the package. It does not publish the 
 6. Create and push an annotated Git tag:
 
    ```shell
-   git tag -a 0.8.1 -m "Release 0.8.1"
-   git push origin 0.8.1
+   git tag -a $(poetry version --short) -m "v$(poetry version --short)"
+   git push origin --tags
    ```
 
 7. Publish the package:
 
    ```shell
-   poetry publish
+   poetry run twine upload dist/fastapi_mlflow-$(poetry version --short)*
    ```
-
-Replace `0.8.1` with the version that you release.
+   
+   Enter PyPI API token when prompted.
