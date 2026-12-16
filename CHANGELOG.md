@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+## [0.8.1] - 2026-12-16
+### Changed
+- Use FastAPI's default JSON response for prediction responses.
+- Use `JSONResponse` for exception responses.
+
+### Removed
+- Remove the direct `orjson` runtime dependency.
 
 ## [0.8.0] - 2025-04-08
 ### Added
@@ -35,7 +42,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.6.1] - 2023-08-23 - YANKED!
 ### Fixed
-- Generic error handling passes correct request and exception arguments 
+- Generic error handling passes correct request and exception arguments
 
 ## [0.6.0] - 2023-08-23 - YANKED!
 ### Changed
@@ -96,7 +103,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved documentation in the README for public release
 
 ### Fixed
-- Typing annotations, checked with mypy 
+- Typing annotations, checked with mypy
 
 ## [0.1.0] - 2022-01-28
 ### Added
